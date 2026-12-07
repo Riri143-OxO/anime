@@ -1,0 +1,151 @@
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: #ffeaf2;
+  background-image: radial-gradient(#da4b84 1.5px, transparent 1.5px);
+  background-size: 20px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.card {
+  position: relative;
+  background-color: #f0f3e4;
+  width: 100%;
+  max-width: 380px;
+  padding: 40px 28px;
+  border-radius: 28px;
+  border: 3px solid #827c99;
+  box-shadow: 0 8px 0 #2b2640;
+  text-align: center;
+}
+
+
+.sparkle {
+  position: absolute;
+  font-size: 32px;
+  line-height: 1;
+  user-select: none;
+}
+
+.sparkle-yellow {
+  top: 15px;
+  left: 18px;
+  color: #ffd43b;
+}
+
+.sparkle-pink {
+  bottom: 120px;
+  right: 18px;
+  color: #ff307f;
+}
+
+
+.badge {
+  display: inline-block;
+  background-color: #8b78e6;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+  padding: 5px 16px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+
+
+h1 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 40px;
+  color: #ff7aa8;
+  -webkit-text-stroke: 2px #2b2640;
+  text-shadow: 3px 3px 0 #2b2640;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+
+
+.question {
+  font-size: 17px;
+  font-weight: 700;
+  color: #f54479;
+  line-height: 1.4;
+  margin-bottom: 24px;
+}
+
+
+.input-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  color: #3a3552;
+  letter-spacing: 0.8px;
+  margin-bottom: 6px;
+  padding-left: 4px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px 16px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #2b2640;
+  background-color: #ffffff;
+  border: 2.5px solid #2b2640;
+  border-radius: 16px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input-group input::placeholder {
+  color: #a09cb0;
+}
+
+.input-group input:focus {
+  border-color: #8b78e6;
+}
+
+
+button {
+  width: 100%;
+  padding: 15px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+  color: #2b2640;
+  background-color: #ffd43b;
+  border: 2.5px solid #2b2640;
+  border-radius: 16px;
+  box-shadow: 0 5px 0 #2b2640;
+  cursor: pointer;
+  transition: transform 0.1s, box-shadow 0.1s;
+  margin-bottom: 24px;
+}
+
+button:active {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 #2b2640;
+}
+
+#resultado {
+  font-size: 16px;
+  font-weight: 800;
+  color: #3a3552;
+}
